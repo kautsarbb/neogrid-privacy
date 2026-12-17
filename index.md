@@ -72,4 +72,4 @@ I may update this policy from time to time, for example when new features are ad
 
 If you have any questions about this privacy policy, you can contact me at:
 
-**[YOUR CONTACT EMAIL]**
+**[kautsarbb11@gmail.com]**
